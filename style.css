@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f2f2f2;
+    padding-top: 30px;
+}
+
+#startBlock {
+    margin-bottom: 30px;
+}
+
+#nameInput {
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 2px solid #555;
+}
+
+#startBtn {
+    padding: 10px 25px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    background: #00cc55;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.player-box {
+    text-align: center;
+}
+
+.score {
+    background: #22b2ff;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.number {
+    background: yellow;
+    width: 15vw;           /* ширина = 15% ширины окна */
+    height: 15vw;          /* высота = такая же, чтобы оставался круг */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6vw;        /* размер числа пропорционален ширине окна */
+    border: 0.5vw solid #000;
+    margin: auto;
+    min-width: 80px;       /* минимальный размер, чтобы на очень маленьких экранах не стало слишком маленьким */
+    min-height: 80px;
+    max-width: 200px;      /* ограничение максимального размера */
+    max-height: 200px;
+}
+
+
+#generateBtn {
+    background: lime;
+    padding: 20px 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 28px;
+    cursor: pointer;
+    margin: 20px;
+    font-weight: bold;
+}
+
+#restartBtn {
+    background: #ff4444;
+    padding: 15px 50px;
+    border: none;
+    border-radius: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    margin: 20px;
+    font-weight: bold;
+    color: white;
+}
